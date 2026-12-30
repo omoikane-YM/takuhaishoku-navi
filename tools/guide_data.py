@@ -74,11 +74,11 @@ GUIDES.append(dict(
 <div class="compare-table-wrap"><table class="compare-table">
 <thead><tr><th>重視するポイント</th><th>候補になるサービス</th><th>選ぶときの見どころ</th></tr></thead>
 <tbody>
-<tr><td>味とメニューの豊富さ</td><td>[[frozen-meal/delipicks|DELIPICKS]]、[[frozen-meal/meals|Meals]]、[[frozen-meal/nichirei-kikubari-gozen|ニチレイ気くばり御膳]]</td><td>メニュー数や監修・開発体制が公開されているため、好みの系統があるか確認しやすい。</td></tr>
+<tr><td>味とメニューの豊富さ</td><td>[[frozen-meal/delipicks|DELIPICKS]]、[[frozen-meal/meals|Meals]]</td><td>メニュー数や監修・開発体制が公開されているため、好みの系統があるか確認しやすい。</td></tr>
 <tr><td>食事制限・栄養管理</td><td>[[frozen-meal/tsurukame-kitchen|Dr.つるかめキッチン]]、[[frozen-meal/taihei|宅配弁当のタイヘイ]]、[[frozen-meal/medimeal|メディミール]]</td><td>糖質・塩分・カロリーなど、どの制限に対応したコースがあるかを確認。</td></tr>
 <tr><td>栄養素を意識</td><td>[[frozen-meal/soyokaze|食のそよ風]]、[[frozen-meal/greenspoon|GREEN SPOON]]</td><td>たんぱく質・食物繊維など、公開されている栄養設計を比較。</td></tr>
 <tr><td>添加物・原材料</td><td>[[frozen-meal/fit-food-home|FIT FOOD HOME]]、[[frozen-meal/wanmairu|わんまいる]]、[[frozen-meal/tsukurioki-chef|シェフの無添つくりおき]]</td><td>「無添加」「国産」の範囲を各社の説明で確認。</td></tr>
-<tr><td>気軽に試したい</td><td>[[frozen-meal/nichirei-kikubari-gozen|ニチレイ気くばり御膳]]</td><td>定期ではない単発のお試しセットがある点が特徴。</td></tr>
+<tr><td>気軽に試したい</td><td>[[frozen-meal/delipicks|DELIPICKS]]</td><td>送料無料のお試しセットから始められる点が特徴。</td></tr>
 <tr><td>冷蔵の手作り惣菜</td><td>[[frozen-meal/tsukurio|ツクリオ]]、[[frozen-meal/watami-takushoku-direct|ワタミの宅食ダイレクト]]</td><td>冷凍弁当との違い（保存期間・受け取り方法）を確認。</td></tr>
 </tbody></table></div>'''),
         ('mistakes', 'よくある失敗と対策', '''
@@ -94,7 +94,7 @@ GUIDES.append(dict(
 <div class="merit-box"><h3>「とにかく手間を省きたい」</h3><p>メニュー数が多く、飽きにくいサービスを選びます。例：[[frozen-meal/delipicks|DELIPICKS]]、[[frozen-meal/meals|Meals]]。まずはお試しで味を確かめてから定期便へ進むと安心です。</p></div>
 <div class="merit-box"><h3>「食事制限・数値が気になる」</h3><p>栄養表示が細かく、監修体制が明記されたサービスを選びます。例：[[frozen-meal/tsurukame-kitchen|Dr.つるかめキッチン]]、[[frozen-meal/medimeal|メディミール]]、[[frozen-meal/taihei|宅配弁当のタイヘイ]]。通院中の方は、主治医にも相談してください。</p></div>
 <div class="merit-box"><h3>「添加物や原材料が気になる」</h3><p>原材料表示と、「何を使っていないか」の範囲を確認できるサービスを選びます。例：[[frozen-meal/fit-food-home|FIT FOOD HOME]]、[[frozen-meal/wanmairu|わんまいる]]、[[frozen-meal/tsukurioki-chef|シェフの無添つくりおき]]。</p></div>
-<div class="merit-box"><h3>「まずは気軽に試したい」</h3><p>定期購入の縛りがない、または初回だけ試せるサービスから始めます。例：[[frozen-meal/nichirei-kikubari-gozen|ニチレイ気くばり御膳]]（お試しセット）。</p></div>
+<div class="merit-box"><h3>「まずは気軽に試したい」</h3><p>定期購入の縛りがない、または初回だけ試せるサービスから始めます。例：[[frozen-meal/delipicks|DELIPICKS]]（お試しセット）。</p></div>
 </div>'''),
         ('after', '届いたあとの保管と食べ方の注意', '''
 <ul>
